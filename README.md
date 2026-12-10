@@ -40,3 +40,11 @@ Understood JavaScript variables, data types, and basic programming concepts. Pra
 ---
 
 One day at a time. One step closer to becoming a MERN Stack Developer!
+
+## Day 2 - JavaScript Practice
+
+- Learned JavaScript Operators.
+- Practiced Conditional Statements.
+- Learned if, else if and else.
+- Practiced switch statements.
+- Completed JavaScript exercises.
